@@ -1,0 +1,1274 @@
+// {
+//   "metadata": {
+//     "collected_at": "2026-3-24",
+//     "description": "ZJ Humanoid ROS1 APIs",
+//     "version": "v1.3.0"
+//   },
+//   "services": {
+//     "audio": [
+//       {
+//         "name": "/zj_humanoid/audio/LLM_chat",
+//         "description": "LLM对话服务",
+//         "type": "audio/LLM_chat"
+//       },
+//       {
+//         "name": "/zj_humanoid/audio/listen",
+//         "description": "倾听服务",
+//         "type": "audio/Listen"
+//       },
+//       {
+//         "name": "/zj_humanoid/audio/media_play",
+//         "description": "音频文件播放",
+//         "type": "audio/MediaPlay"
+//       },
+//       {
+//         "name": "/zj_humanoid/audio/microphone/get_devices_list",
+//         "description": "麦克风列表",
+//         "type": "audio/GetDeviceList"
+//       },
+//       {
+//         "name": "/zj_humanoid/audio/microphone/select_device",
+//         "description": "选中麦克风",
+//         "type": "audio/SetDevice"
+//       },
+//       {
+//         "name": "/zj_humanoid/audio/speaker/get_devices_list",
+//         "description": "获取播放设备",
+//         "type": "audio/GetDeviceList"
+//       },
+//       {
+//         "name": "/zj_humanoid/audio/speaker/get_volume",
+//         "description": "获取当前音量",
+//         "type": "audio/GetVolume"
+//       },
+//       {
+//         "name": "/zj_humanoid/audio/speaker/select_device",
+//         "description": "选中生效喇叭",
+//         "type": "audio/SetDevice"
+//       },
+//       {
+//         "name": "/zj_humanoid/audio/speaker/set_volume",
+//         "description": "设置音量大小",
+//         "type": "audio/SetVolume"
+//       },
+//       {
+//         "name": "/zj_humanoid/audio/tts_service",
+//         "description": "文字转语音",
+//         "type": "audio/TTS"
+//       },
+//       {
+//         "name": "/zj_humanoid/audio/version",
+//         "description": "语音模块的版本号",
+//         "type": "std_srvs/Trigger"
+//       }
+//     ],
+//     "hand": [
+//       {
+//         "name": "/zj_humanoid/hand/finger_pressures/left/zero",
+//         "description": "置零手指传感器",
+//         "type": "std_srvs/Trigger"
+//       },
+//       {
+//         "name": "/zj_humanoid/hand/gesture_switch/dual",
+//         "description": "双手手势切换",
+//         "type": "hand/Gesture"
+//       },
+//       {
+//         "name": "/zj_humanoid/hand/gesture_switch/left",
+//         "description": "左手手势切换",
+//         "type": "hand/Gesture"
+//       },
+//       {
+//         "name": "/zj_humanoid/hand/gesture_switch/right",
+//         "description": "右手手势切换",
+//         "type": "hand/Gesture"
+//       },
+//       {
+//         "name": "/zj_humanoid/hand/joint_switch/dual",
+//         "description": "双手手掌关节运动",
+//         "type": "hand/HandJoint"
+//       },
+//       {
+//         "name": "/zj_humanoid/hand/joint_switch/left",
+//         "description": "左手手掌关节运动",
+//         "type": "hand/HandJoint"
+//       },
+//       {
+//         "name": "/zj_humanoid/hand/joint_switch/right",
+//         "description": "右手手掌关节运动",
+//         "type": "hand/HandJoint"
+//       },
+//       {
+//         "name": "/zj_humanoid/hand/task_switch/left",
+//         "description": "左手掌任务控制",
+//         "type": "std_srvs/Bool"
+//       },
+//       {
+//         "name": "/zj_humanoid/hand/task_switch/right",
+//         "description": "右手掌任务控制",
+//         "type": "std_srvs/Bool"
+//       },
+//       {
+//         "name": "/zj_humanoid/hand/version",
+//         "description": "灵巧手版本号",
+//         "type": "std_srvs/Trigger"
+//       },
+//       {
+//         "name": "/zj_humanoid/hand/wrist_force_sensor/left/zero",
+//         "description": "置零腕部传感器",
+//         "type": "std_srvs/Trigger"
+//       }
+//     ],
+//     "lowerlimb": [
+//       {
+//         "name": "/zj_humanoid/lowerlimb/version",
+//         "description": "下肢模块版本",
+//         "type": "std_srvs/Trigger"
+//       }
+//     ],
+//     "manipulation": [
+//       {
+//         "name": "/zj_humanoid/manipulation/camera_calibration",
+//         "description": "相机内外参标定",
+//         "type": "manipulation/CameraCalibration"
+//       },
+//       {
+//         "name": "/zj_humanoid/manipulation/execute_pick_task",
+//         "description": "执行抓取服务",
+//         "type": "manipulation/ExecutePickTask"
+//       },
+//       {
+//         "name": "/zj_humanoid/manipulation/grasp_teach_service",
+//         "description": "视觉抓取示教",
+//         "type": "manipulation/GraspTeach"
+//       },
+//       {
+//         "name": "/zj_humanoid/manipulation/joint_space_trajectory_planner",
+//         "description": "关节空间轨迹规划",
+//         "type": "manipulation/GetTrajectory"
+//       },
+//       {
+//         "name": "/zj_humanoid/manipulation/pose_estimation_service",
+//         "description": "获取目标位姿",
+//         "type": "manipulation/PoseEst"
+//       },
+//       {
+//         "name": "/zj_humanoid/manipulation/pose_space_trajectory_planner",
+//         "description": "末端轨迹规划",
+//         "type": "manipulation/MotionPlan"
+//       },
+//       {
+//         "name": "/zj_humanoid/manipulation/scene_update",
+//         "description": "场景更新",
+//         "type": "manipulation/SceneUpdate"
+//       },
+//       {
+//         "name": "/zj_humanoid/manipulation/version",
+//         "description": "操作模块版本号",
+//         "type": ""
+//       }
+//     ],
+//     "navigation": [
+//       {
+//         "name": "/zj_humanoid/navigation/version",
+//         "description": "定位导航版本号",
+//         "type": "std_srvs/Trigger"
+//       },
+//       {
+//         "name": "/perception/mapping_service",
+//         "description": "开始建图服务",
+//         "type": "naviai_localization_msgs/Mapping"
+//       },
+//       {
+//         "name": "/perception/post_processing",
+//         "description": "结束建图服务",
+//         "type": "naviai_localization_msgs/Post_processing"
+//       },
+//       {
+//         "name": "/zj_humanoid/navigation/get_map_list",
+//         "description": "获取可用地图列表",
+//         "type": "map_server_msgs/GetMapList"
+//       },
+//       {
+//         "name": "/zj_humanoid/navigation/set_map",
+//         "description": "设置地图服务",
+//         "type": "map_server_msgs/SetMap"
+//       },
+//       {
+//         "name": "/zj_humanoid/navigation/get_cur_map_info",
+//         "description": "获取当前地图信息",
+//         "type": "map_server_msgs/GetCurMapInfo"
+//       }
+//     ],
+//     "robot": [
+//       {
+//         "name": "/zj_humanoid/robot/basic_info",
+//         "description": "机器人基础信息",
+//         "type": "zj_robot/BasicInfo"
+//       },
+//       {
+//         "name": "/zj_humanoid/robot/face_show/media_play",
+//         "description": "脸部显示视频",
+//         "type": "zj_robot/FaceShow"
+//       },
+//       {
+//         "name": "/zj_humanoid/robot/face_show/text_show",
+//         "description": "脸部显示文字",
+//         "type": "zj_robot/FaceText"
+//       },
+//       {
+//         "name": "/zj_humanoid/robot/joint_motor/set_zero",
+//         "description": "电机自动标零",
+//         "type": "zj_robot/SetZero"
+//       },
+//       {
+//         "name": "/zj_humanoid/robot/orin_states/connect_wifi",
+//         "description": "orin连接wifi",
+//         "type": "zj_robot/ConnectWifi"
+//       },
+//       {
+//         "name": "/zj_humanoid/robot/orin_states/wifi_list",
+//         "description": "orin_wifi列表",
+//         "type": "zj_robot/WifiList"
+//       },
+//       {
+//         "name": "/zj_humanoid/robot/pico_states/connect_wifi",
+//         "description": "pico连接wifi",
+//         "type": "zj_robot/ConnectWifi"
+//       },
+//       {
+//         "name": "/zj_humanoid/robot/pico_states/wifi_list",
+//         "description": "pico_wifi列表",
+//         "type": "zj_robot/WifiList"
+//       },
+//       {
+//         "name": "/zj_humanoid/robot/set_robot_state/OFF",
+//         "description": "触发后3秒大小脑关机",
+//         "type": "std_srvs/Trigger",
+//         "note": "将机器人关机 3秒后，大小脑关机，之后后没法检测到机器人建立ros链接",
+//         "demos": []
+//       },
+//       {
+//         "name": "/zj_humanoid/robot/set_robot_state/restart",
+//         "description": "机器人进入软急停状态后重新启动运动控制，最长等待60s",
+//         "type": "std_srvs/Trigger"
+//       },
+//       {
+//         "name": "/zj_humanoid/robot/set_robot_state/run",
+//         "description": "启动机器人运动控制，最长等待60s",
+//         "type": "std_srvs/Trigger"
+//       },
+//       {
+//         "name": "/zj_humanoid/robot/set_robot_state/stop",
+//         "description": "机器人软急停",
+//         "type": "std_srvs/Trigger"
+//       }
+//     ],
+//     "sensor": [
+//       {
+//         "name": "/zj_humanoid/sensor/CAM_A/camera_info",
+//         "description": "导航相机左眼参数信息",
+//         "type": "sensor/CameraInfo"
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/CAM_B/camera_info",
+//         "description": "导航相机右眼参数信息",
+//         "type": "sensor/CameraInfo"
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/CAM_C/camera_info",
+//         "description": "导航相机右侧太阳穴相机参数信息",
+//         "type": "sensor/CameraInfo"
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/CAM_D/camera_info",
+//         "description": "导航相机左侧太阳穴相机参数信息",
+//         "type": "sensor/CameraInfo"
+//       }
+//     ],
+//     "upperlimb": [
+//       {
+//         "name": "/zj_humanoid/upperlimb/FK/left_arm",
+//         "description": "左臂正解",
+//         "type": "upperlimb/FK"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/FK/right_arm",
+//         "description": "右臂正解",
+//         "type": "upperlimb/FK"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/IK/left_arm",
+//         "description": "左臂逆解",
+//         "type": "upperlimb/IK"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/IK/right_arm",
+//         "description": "右臂逆解",
+//         "type": "upperlimb/IK"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/go_down/dual_arm",
+//         "description": "双臂放下",
+//         "type": "std_srvs/Trigger"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/go_down/left_arm",
+//         "description": "左臂放下",
+//         "type": "std_srvs/Trigger"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/go_down/right_arm",
+//         "description": "右臂放下",
+//         "type": "std_srvs/Trigger"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/go_home/dual_arm",
+//         "description": "双臂回到home点",
+//         "type": "std_srvs/Trigger"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/go_home/left_arm",
+//         "description": "左臂回到home点",
+//         "type": "std_srvs/Trigger"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/go_home/lifting",
+//         "description": "升降回到内home点",
+//         "type": "std_srvs/Trigger"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/go_home/neck",
+//         "description": "脖子回到home点",
+//         "type": "std_srvs/Trigger"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/go_home/right_arm",
+//         "description": "右臂回到home点",
+//         "type": "std_srvs/Trigger"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/go_home/waist",
+//         "description": "腰部回到home点",
+//         "type": "std_srvs/Trigger"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/go_home/whole_body",
+//         "description": "全身回到home点",
+//         "type": "upperlimb/ArmType"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/movej/dual_arm",
+//         "description": "双臂点到点运动",
+//         "type": "upperlimb/MoveJ"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/movej/left_arm",
+//         "description": "左臂点到点运动",
+//         "type": "upperlimb/MoveJ"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/movej/lifting",
+//         "description": "升降点到点运动",
+//         "type": "upperlimb/MoveJ"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/movej/neck",
+//         "description": "脖子点到点运动",
+//         "type": "upperlimb/MoveJ"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/movej/right_arm",
+//         "description": "右臂点到点运动",
+//         "type": "upperlimb/MoveJ"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/movej/waist",
+//         "description": "腰部点到点运动",
+//         "type": "upperlimb/MoveJ"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/movej/whole_body",
+//         "description": "全身点到点运动",
+//         "type": "upperlimb/MoveJ"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/movej_by_path/dual_arm",
+//         "description": "双臂点到点轨迹运动",
+//         "type": "upperlimb/MoveJByPath"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/movej_by_path/left_arm",
+//         "description": "左臂点到点轨迹运动",
+//         "type": "upperlimb/MoveJByPath"
+//       },
+//         {
+//         "name": "/zj_humanoid/upperlimb/movej_by_path/neck",
+//         "description": "脖子点到点轨迹运动",
+//         "type": "upperlimb/MoveJByPath"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/movej_by_path/waist",
+//         "description": "腰部点到点轨迹运动",
+//         "type": "upperlimb/MoveJByPath"
+//       },
+//         {
+//         "name": "/zj_humanoid/upperlimb/movej_by_path/lifting",
+//         "description": "升降点到点轨迹运动",
+//         "type": "upperlimb/MoveJByPath"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/movej_by_path/whole_body",
+//         "description": "全身点到点轨迹运动",
+//         "type": "upperlimb/MoveJByPath"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/movej_by_path/right_arm",
+//         "description": "右臂点到点轨迹运动",
+//         "type": "upperlimb/MoveJByPath"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/movej_by_pose/dual_arm",
+//         "description": "双臂末端位姿点到点运动",
+//         "type": "upperlimb/MoveJByPose"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/movej_by_pose/left_arm",
+//         "description": "左臂末端位姿点到点运动",
+//         "type": "upperlimb/MoveJByPose"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/movej_by_pose/right_arm",
+//         "description": "右臂末端位姿点到点运动",
+//         "type": "upperlimb/MoveJByPose"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/movel/dual_arm",
+//         "description": "双臂末端位姿点到点运动",
+//         "type": "upperlimb/MoveL"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/movel/left_arm",
+//         "description": "左臂末端直线运动",
+//         "type": "upperlimb/MoveL"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/movel/right_arm",
+//         "description": "右臂末端直线运动",
+//         "type": "upperlimb/MoveL"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/movel_by_path/dual_arm",
+//         "description": "双臂末端直线轨迹运动",
+//         "type": "upperlimb/MoveLByPath"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/movel_by_path/left_arm",
+//         "description": "左臂末端直线轨迹运动",
+//         "type": "upperlimb/MoveLByPath"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/movel_by_path/right_arm",
+//         "description": "右臂末端直线轨迹运动",
+//         "type": "upperlimb/MoveLByPath"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/clear_servo_params",
+//         "description": "清除伺服参数",
+//         "type": "upperlimb/Servo"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/set_servo_params",
+//         "description": "设置伺服参数",
+//         "type": "upperlimb/Servo"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/collision_detection/set_params",
+//         "description": "设置碰撞检测参数",
+//         "type": "upperlimb/ParamsSet"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/is_singular/left_arm",
+//         "description": "检查左臂是否处于奇异点",
+//         "type": "upperlimb/IsSingular"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/is_singular/right_arm",
+//         "description": "检查右臂是否处于奇异点",
+//         "type": "upperlimb/IsSingular"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/stop",
+//         "description": "停止上肢运动",
+//         "type": "std_srvs/Trigger"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/teach_mode/enter",
+//         "description": "进入示教模式",
+//         "type": "upperlimb/ArmType"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/teach_mode/exit",
+//         "description": "退出示教模式",
+//         "type": "upperlimb/ArmType"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/version",
+//         "description": "查询当前上肢子系统的软件版本号",
+//         "type": "std_srvs/Trigger"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/safety_lock",
+//         "description": "解除上肢锁定",
+//         "type": "std_srvs/Trigger"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/unlock",
+//         "description": "安全锁定",
+//         "type": "std_srvs/Trigger"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/payload/set",
+//         "description": "设置负载参数",
+//         "type": "upperlimb/PayLoadGet"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/payload/get",
+//         "description": "读取负载参数",
+//         "type": "upperlimb/PayLoadGet"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/motion/lists",
+//         "description": "获取动作列表",
+//         "type": "upperlimb/FilesLists"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/motion/load",
+//         "description": "加载动作文件",
+//         "type": "upperlimb/MotionsManage"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/motion/loaded_lists",
+//         "description": "获取已加载动作列表",
+//         "type": "upperlimb/MotionsLoadedList"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/motion/unload",
+//         "description": "加载动作文件",
+//         "type": "upperlimb/MotionsManage"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/enable_speedj",
+//         "description": "启用上肢速度点到点运动",
+//         "type": "std_srvs/SetBool"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/enable_speedl",
+//         "description": "启用上肢速度点到点运动",
+//         "type": "std_srvs/SetBool"
+//       }
+//     ]
+//   },
+//   "topics": {
+//     "audio": [
+//       {
+//         "name": "/zj_humanoid/audio/asr_text",
+//         "description": "语音转文字",
+//         "type": "std_msgs/String",
+//         "direction": "subscribe"
+//       },
+//       {
+//         "name": "/zj_humanoid/audio/audio_data",
+//         "description": "音频流数据",
+//         "type": "audio/AudioData",
+//         "direction": "subscribe",
+//         "throttle_rate": 10
+//       },
+//       {
+//         "name": "/zj_humanoid/audio/listen_state",
+//         "description": "倾听状态获取",
+//         "type": "std_msgs/Bool",
+//         "direction": "subscribe",
+//         "throttle_rate": 10
+//       },
+//       {
+//         "name": "/zj_humanoid/audio/listen",
+//         "description": "倾听状态开关",
+//         "type": "std_msgs/Bool",
+//         "direction": "publish",
+//         "throttle_rate": 10
+//       }
+//     ],
+//     "hand": [
+//       {
+//         "name": "/zj_humanoid/hand/finger_pressures/left",
+//         "description": "左手压力传感器读取",
+//         "type": "hand/PressureSensor",
+//         "direction": "subscribe"
+//       },
+//       {
+//         "name": "/zj_humanoid/hand/finger_pressures/right",
+//         "description": "右手压力传感器读取",
+//         "type": "hand/PressureSensor",
+//         "direction": "subscribe"
+//       },
+//       {
+//         "name": "/zj_humanoid/hand/joint_states",
+//         "description": "手部关节状态",
+//         "type": "sensor_msgs/JointState",
+//         "direction": "subscribe",
+//         "throttle_rate": 10
+//       },
+//       {
+//         "name": "/zj_humanoid/hand/wrist_force_sensor/left",
+//         "description": "右手腕部六维力传感器读取",
+//         "type": "geometry_msgs/WrenchStamped",
+//         "direction": "subscribe",
+//         "throttle_rate": 10
+//       },
+//       {
+//         "name": "/zj_humanoid/hand/wrist_force_sensor/right",
+//         "description": "左手腕部六维力传感器读取",
+//         "type": "geometry_msgs/WrenchStamped",
+//         "direction": "subscribe",
+//         "throttle_rate": 10
+//       }
+//     ],
+//     "lowerlimb": [
+//       {
+//         "name": "/zj_humanoid/lowerlimb/body_imu",
+//         "description": "腰部imu值",
+//         "type": "sensor_msgs/JointState",
+//         "direction": "subscribe",
+//         "throttle_rate": 10
+//       },
+//       {
+//         "name": "/zj_humanoid/lowerlimb/cmd_vel/calib",
+//         "description": "导航控制行走",
+//         "type": "geometry_msgs/Twist",
+//         "direction": "publish",
+//         "throttle_rate": 100
+//       },
+//       {
+//         "name": "/zj_humanoid/lowerlimb/cmd_vel/joy",
+//         "description": "游戏手柄控制行走",
+//         "type": "geometry_msgs/Twist",
+//         "direction": "publish",
+//         "throttle_rate": 100
+//       },
+//       {
+//         "name": "/zj_humanoid/lowerlimb/cmd_vel/web",
+//         "description": "网页控制行走",
+//         "type": "geometry_msgs/Twist",
+//         "direction": "publish",
+//         "throttle_rate": 100
+//       },
+//       {
+//         "name": "/zj_humanoid/lowerlimb/debug_info",
+//         "description": "运控debug信息",
+//         "type": "std_msgs/String",
+//         "direction": "subscribe",
+//         "throttle_rate": 1000
+//       },
+//       {
+//         "name": "/zj_humanoid/lowerlimb/occupancy_state",
+//         "description": "设置为下肢控制模式",
+//         "type": "std_msgs/Int8",
+//         "direction": "publish"
+//       },
+//       {
+//         "name": "/zj_humanoid/lowerlimb/set_lie",
+//         "description": "下肢泄力软急停",
+//         "type": "std_msgs/Float32",
+//         "direction": "publish"
+//       },
+//       {
+//         "name": "/zj_humanoid/lowerlimb/set_stand",
+//         "description": "站立姿态初始化",
+//         "type": "std_msgs/Float32",
+//         "direction": "publish"
+//       },
+//       {
+//         "name": "/zj_humanoid/lowerlimb/start_move",
+//         "description": "下肢开启运动模式",
+//         "type": "std_msgs/Float32",
+//         "direction": "publish"
+//       }
+//     ],
+//     "navigation": [
+//       {
+//         "name": "/zj_humanoid/navigation/local_map",
+//         "description": "局部障碍物信息",
+//         "type": "navigation/LocalMap",
+//         "direction": "subscribe",
+//         "throttle_rate": 100
+//       },
+//       {
+//         "name": "/zj_humanoid/navigation/map",
+//         "description": "全局地图信息",
+//         "type": "nav_msgs/OccupancyGrid",
+//         "direction": "subscribe"
+//       },
+//       {
+//         "name": "/perception/perception_code",
+//         "description": "感知状态错误码",
+//         "type": "module_common_msgs/ModuleStatus",
+//         "direction": "subscribe"
+//       },
+//       {
+//         "name": "/perception/location_code",
+//         "description": "定位状态错误码",
+//         "type": "module_common_msgs/ModuleStatus",
+//         "direction": "subscribe"
+//       },
+//       {
+//         "name": "/perception/mapping_code",
+//         "description": "建图状态错误码",
+//         "type": "module_common_msgs/ModuleStatus",
+//         "direction": "subscribe"
+//       },
+//       {
+//         "name": "/zj_humanoid/navigation/odom_info",
+//         "description": "当前位姿信息",
+//         "type": "nav_msgs/Odometry",
+//         "direction": "subscribe",
+//         "throttle_rate": 100
+//       },
+//       {
+//         "name": "/zj_humanoid/navigation/navigation_code",
+//         "description": "导航状态错误码",
+//         "type": "navigation/ModuleStatus",
+//         "direction": "subscribe",
+//         "throttle_rate": 1000
+//       }
+//     ],
+//     "robot": [
+//       {
+//         "name": "/zj_humanoid/robot/battery_info",
+//         "description": "电池相关信息",
+//         "type": "sensor_msgs/BatteryState",
+//         "direction": "subscribe",
+//         "throttle_rate": 1000
+//       },
+//       {
+//         "name": "/zj_humanoid/robot/connection_status",
+//         "description": "连接状态",
+//         "type": "zj_robot/RobotState",
+//         "direction": "subscribe",
+//         "throttle_rate": 1000
+//       },
+//       {
+//         "name": "/zj_humanoid/robot/joint_motor/errors",
+//         "description": "关节电机错误信息",
+//         "type": "sensor_msgs/JointState",
+//         "direction": "subscribe",
+//         "throttle_rate": 1000
+//       },
+//       {
+//         "name": "/zj_humanoid/robot/joint_motor/temperatures",
+//         "description": "关节电机温度信息",
+//         "type": "sensor_msgs/JointState",
+//         "direction": "subscribe",
+//         "throttle_rate": 1000
+//       },
+//       {
+//         "name": "/zj_humanoid/robot/monitor",
+//         "description": "整机运行状态检测",
+//         "type": "zj_robot/ModulesMonitor",
+//         "direction": "subscribe",
+//         "throttle_rate": 1000
+//       },
+//       {
+//         "name": "/zj_humanoid/robot/orin_states/errors",
+//         "description": "orin错误汇总",
+//         "type": "zj_robot/Errors",
+//         "direction": "subscribe",
+//         "throttle_rate": 1000
+//       },
+//       {
+//         "name": "/zj_humanoid/robot/orin_states/resource",
+//         "description": "orin资源统计",
+//         "type": "zj_robot/Resource",
+//         "direction": "subscribe",
+//         "throttle_rate": 1000
+//       },
+//       {
+//         "name": "/zj_humanoid/robot/pico_states/errors",
+//         "description": "pico错误汇总",
+//         "type": "zj_robot/Errors",
+//         "direction": "subscribe",
+//         "throttle_rate": 1000
+//       },
+//       {
+//         "name": "/zj_humanoid/robot/pico_states/resource",
+//         "description": "pico资源统计",
+//         "type": "zj_robot/Resource",
+//         "direction": "subscribe"
+//       },
+//       {
+//         "name": "/zj_humanoid/robot/robot_state",
+//         "description": "机器人运控状态机",
+//         "type": "zj_robot/RobotState",
+//         "direction": "subscribe"
+//       },
+//       {
+//         "name": "/zj_humanoid/robot/work_status_from_start",
+//         "description": "整机工作状态",
+//         "type": "zj_robot/WorkStatus",
+//         "direction": "subscribe",
+//         "throttle_rate": 1000
+//       }
+//     ],
+//     "sensor": [
+//       {
+//         "name": "/zj_humanoid/sensor/CAM_A/compressed",
+//         "description": "导航相机左眼JPG图像",
+//         "type": "sensor_msgs/CompressedImage",
+//         "direction": "subscribe",
+//         "throttle_rate": 62.5
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/CAM_A/image_raw",
+//         "description": "导航相机左眼原始图像",
+//         "type": "sensor_msgs/Image",
+//         "direction": "subscribe",
+//         "throttle_rate": 62.5
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/CAM_B/compressed",
+//         "description": "导航相机右眼JPG图像",
+//         "type": "sensor_msgs/CompressedImage",
+//         "direction": "subscribe",
+//         "throttle_rate": 62.5
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/CAM_B/image_raw",
+//         "description": "导航相机右眼原始图像",
+//         "type": "sensor_msgs/Image",
+//         "direction": "subscribe",
+//         "throttle_rate": 62.5
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/CAM_C/compressed",
+//         "description": "右边太阳穴导航相机JPG图像",
+//         "type": "sensor_msgs/CompressedImage",
+//         "direction": "subscribe",
+//         "throttle_rate": 62.5
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/CAM_C/image_raw",
+//         "description": "右边太阳穴导航相机原始图像",
+//         "type": "sensor_msgs/Image",
+//         "direction": "subscribe",
+//         "throttle_rate": 62.5
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/CAM_D/compressed",
+//         "description": "左边太阳穴导航相机JPG图像",
+//         "type": "sensor_msgs/CompressedImage",
+//         "direction": "subscribe",
+//         "throttle_rate": 62.5
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/CAM_D/image_raw",
+//         "description": "左边太阳穴导航相机原始图像",
+//         "type": "sensor_msgs/Image",
+//         "direction": "subscribe",
+//         "throttle_rate": 62.5
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/head_imu",
+//         "description": "头部IMU数据",
+//         "type": "sensor_msgs/Imu",
+//         "direction": "subscribe",
+//         "throttle_rate": 10
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/realsense_down/aligned_depth_to_color/camera_info",
+//         "description": "腹部深度相机aligned参数信息",
+//         "type": "sensor_msgs/CameraInfo",
+//         "direction": "subscribe",
+//         "throttle_rate": 33.33
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/realsense_down/aligned_depth_to_color/image_raw",
+//         "description": "腹部深度相机aligned原始图像",
+//         "type": "sensor_msgs/Image",
+//         "direction": "subscribe",
+//         "throttle_rate": 33.33
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/realsense_down/aligned_depth_to_color/image_raw/compressed",
+//         "description": "腹部深度相机aligned压缩图像",
+//         "type": "sensor_msgs/Image",
+//         "direction": "subscribe",
+//         "throttle_rate": 33.33
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/realsense_down/color/camera_info",
+//         "description": "腹部深度相机RGB参数信息",
+//         "type": "sensor_msgs/CameraInfo",
+//         "direction": "subscribe",
+//         "throttle_rate": 33.33
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/realsense_down/color/image_raw",
+//         "description": "腹部深度相机RGB原始图像",
+//         "type": "sensor_msgs/Image",
+//         "direction": "subscribe",
+//         "throttle_rate": 33.33
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/realsense_down/color/image_raw/compressed",
+//         "description": "腹部深度相机RGB压缩图像",
+//         "type": "sensor_msgs/Image",
+//         "direction": "subscribe",
+//         "throttle_rate": 33.33
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/realsense_down/depth/camera_info",
+//         "description": "腹部深度相机深度参数信息",
+//         "type": "sensor_msgs/CameraInfo",
+//         "direction": "subscribe",
+//         "throttle_rate": 33.33
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/realsense_down/depth/image_rect_raw",
+//         "description": "腹部深度相机深度原始图像",
+//         "type": "sensor_msgs/Image",
+//         "direction": "subscribe",
+//         "throttle_rate": 33.33
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/realsense_down/depth/image_rect_raw/compressed",
+//         "description": "腹部深度相机深度压缩图",
+//         "type": "sensor_msgs/Image",
+//         "direction": "subscribe",
+//         "throttle_rate": 33.33
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/realsense_up/aligned_depth_to_color/camera_info",
+//         "description": "胸部深度相机aligned参数信息",
+//         "type": "sensor_msgs/CameraInfo",
+//         "direction": "subscribe",
+//         "throttle_rate": 33.33
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/realsense_up/aligned_depth_to_color/image_raw",
+//         "description": "胸部深度相机aligned原始图像",
+//         "type": "sensor_msgs/Image",
+//         "direction": "subscribe",
+//         "throttle_rate": 33.33
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/realsense_up/aligned_depth_to_color/image_raw/compressed",
+//         "description": "胸部深度相机aligned压缩图",
+//         "type": "sensor_msgs/Image",
+//         "direction": "subscribe",
+//         "throttle_rate": 33.33
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/realsense_up/color/camera_info",
+//         "description": "胸部深度相机RGB参数信息",
+//         "type": "sensor_msgs/CameraInfo",
+//         "direction": "subscribe",
+//         "throttle_rate": 33.33
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/realsense_up/color/image_raw",
+//         "description": "胸部深度相机RGB原始图像",
+//         "type": "sensor_msgs/Image",
+//         "direction": "subscribe",
+//         "throttle_rate": 33.33
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/realsense_up/color/image_raw/compressed",
+//         "description": "胸部深度相机RGB压缩图",
+//         "type": "sensor_msgs/Image",
+//         "direction": "subscribe",
+//         "throttle_rate": 33.33
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/realsense_up/depth/camera_info",
+//         "description": "胸部深度相机深度参数信息",
+//         "type": "sensor_msgs/CameraInfo",
+//         "direction": "subscribe",
+//         "throttle_rate": 33.33
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/realsense_up/depth/image_rect_raw",
+//         "description": "胸部深度相机深度原始图像",
+//         "type": "sensor_msgs/Image",
+//         "direction": "subscribe",
+//         "throttle_rate": 33.33
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/realsense_up/depth/image_rect_raw/compressed",
+//         "description": "胸部深度相机深度压缩图像",
+//         "type": "sensor_msgs/Image",
+//         "direction": "subscribe",
+//         "throttle_rate": 33.33
+//       },
+//             {
+//         "name": "/zj_humanoid/sensor/realsense_head/aligned_depth_to_color/camera_info",
+//         "description": "头部深度相机aligned参数信息",
+//         "type": "sensor_msgs/CameraInfo",
+//         "direction": "subscribe",
+//         "throttle_rate": 33.33
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/realsense_head/aligned_depth_to_color/image_raw",
+//         "description": "头部深度相机aligned原始图像",
+//         "type": "sensor_msgs/Image",
+//         "direction": "subscribe",
+//         "throttle_rate": 33.33
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/realsense_head/aligned_depth_to_color/image_raw/compressed",
+//         "description": "头部深度相机aligned压缩图",
+//         "type": "sensor_msgs/Image",
+//         "direction": "subscribe",
+//         "throttle_rate": 33.33
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/realsense_head/color/camera_info",
+//         "description": "头部深度相机RGB参数信息",
+//         "type": "sensor_msgs/CameraInfo",
+//         "direction": "subscribe",
+//         "throttle_rate": 33.33
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/realsense_head/color/image_raw",
+//         "description": "头部深度相机RGB原始图像",
+//         "type": "sensor_msgs/Image",
+//         "direction": "subscribe",
+//         "throttle_rate": 33.33
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/realsense_head/color/image_raw/compressed",
+//         "description": "头部深度相机RGB压缩图",
+//         "type": "sensor_msgs/Image",
+//         "direction": "subscribe",
+//         "throttle_rate": 33.33
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/realsense_head/depth/camera_info",
+//         "description": "头部深度相机深度参数信息",
+//         "type": "sensor_msgs/CameraInfo",
+//         "direction": "subscribe",
+//         "throttle_rate": 33.33
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/realsense_head/depth/image_rect_raw",
+//         "description": "头部深度相机深度原始图像",
+//         "type": "sensor_msgs/Image",
+//         "direction": "subscribe",
+//         "throttle_rate": 33.33
+//       },
+//       {
+//         "name": "/zj_humanoid/sensor/realsense_head/depth/image_rect_raw/compressed",
+//         "description": "头部深度相机深度压缩图像",
+//         "type": "sensor_msgs/Image",
+//         "direction": "subscribe",
+//         "throttle_rate": 33.33
+//       }
+//     ],
+//     "upperlimb": [
+//       {
+//         "name": "/zj_humanoid/upperlimb/joint_states",
+//         "description": "上肢关节位置状态",
+//         "type": "sensor_msgs/JointState",
+//         "direction": "subscribe",
+//         "throttle_rate": 10
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/occupancy_state",
+//         "description": "上肢模式控制",
+//         "type": "std_msgs/Int8",
+//         "direction": "subscribe"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/jacobian/left_arm",
+//         "description": "左臂雅可比矩阵",
+//         "type": "std_msgs/Float64MultiArray",
+//         "direction": "subscribe",
+//         "throttle_rate": 10
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/jacobian/right_arm",
+//         "description": "右臂雅可比矩阵",
+//         "type": "std_msgs/Float64MultiArray",
+//         "direction": "subscribe",
+//         "throttle_rate": 10
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/servoj/left_arm",
+//         "description": "左臂关节空间伺服控制",
+//         "type": "upperlimb/Joints",
+//         "direction": "publish"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/servoj/neck",
+//         "description": "颈部关节空间伺服控制",
+//         "type": "upperlimb/Joints",
+//         "direction": "publish"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/servoj/right_arm",
+//         "description": "右臂关节空间伺服控制",
+//         "type": "upperlimb/Joints",
+//         "direction": "publish"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/servoj/waist",
+//         "description": "腰部关节空间伺服控制",
+//         "type": "upperlimb/Joints",
+//         "direction": "publish",
+//         "note": "关节空间 高频位置控制",
+//         "demos": []
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/servoj/whole_body",
+//         "description": "全身关节空间伺服控制",
+//         "type": "upperlimb/Joints",
+//         "direction": "publish"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/servol/dual_arm",
+//         "description": "双臂笛卡尔空间伺服控制",
+//         "type": "geometry_msgs/Pose",
+//         "direction": "publish"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/servol/left_arm",
+//         "description": "左臂笛卡尔空间伺服控制",
+//         "type": "geometry_msgs/Pose",
+//         "direction": "publish"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/servol/right_arm",
+//         "description": "右臂笛卡尔空间伺服控制",
+//         "type": "geometry_msgs/Pose",
+//         "direction": "publish"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/speedj/enable_speedj",
+//         "description": "启用关节空间速度控制",
+//         "type": "upperlimb/TcpSpeed",
+//         "direction": "publish"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/speedj/left_arm",
+//         "description": "左臂关节空间速度控制",
+//         "type": "upperlimb/TcpSpeed",
+//         "direction": "publish",
+//         "throttle_rate": 10
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/speedj/lift",
+//         "description": "升降关节空间速度控制",
+//         "type": "upperlimb/TcpSpeed",
+//         "direction": "publish",
+//         "throttle_rate": 10
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/speedj/neck",
+//         "description": "头颈关节空间速度控制",
+//         "type": "upperlimb/TcpSpeed",
+//         "direction": "publish",
+//         "throttle_rate": 10
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/speedj/right_arm",
+//         "description": "右臂关节空间速度控制",
+//         "type": "upperlimb/TcpSpeed",
+//         "direction": "publish",
+//         "throttle_rate": 100
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/speedj/waist",
+//         "description": "腰部关节空间速度控制",
+//         "type": "upperlimb/TcpSpeed",
+//         "direction": "publish",
+//         "throttle_rate": 10
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/speedj/whole_body",
+//         "description": "全身关节空间速度控制",
+//         "type": "upperlimb/TcpSpeed",
+//         "direction": "publish",
+//         "throttle_rate": 10
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/speedl/dual_arm",
+//         "description": "双臂笛卡尔空间速度控制",
+//         "type": "upperlimb/SpeedL",
+//         "direction": "publish"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/speedl/left_arm",
+//         "description": "左臂笛卡尔空间速度控制",
+//         "type": "upperlimb/SpeedL",
+//         "direction": "publish"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/speedl/right_arm",
+//         "description": "右臂笛卡尔空间速度控制",
+//         "type": "upperlimb/SpeedL",
+//         "direction": "publish"
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/tcp_pose/left_arm",
+//         "description": "左臂tcp位姿控制",
+//         "type": "upperlimb/Pose",
+//         "direction": "subscribe",
+//         "throttle_rate": 10
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/tcp_pose/right_arm",
+//         "description": "右臂tcp位姿控制",
+//         "type": "upperlimb/Pose",
+//         "direction": "subscribe",
+//         "throttle_rate": 10
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/tcp_speed/dual_arm",
+//         "description": "双臂tcp速度控制",
+//         "type": "upperlimb/TcpSpeed",
+//         "direction": "subscribe",
+//         "throttle_rate": 10
+//       },
+//       {
+//         "name": "/zj_humanoid/upperlimb/uplimb_state",
+//         "description": "上肢状态信息",
+//         "type": "upperlimb/UplimbState",
+//         "direction": "subscribe",
+//         "throttle_rate": 10
+//       }
+//     ],
+//     "agv": [
+//       {
+//         "name": "/calib_vel",
+//         "description": "底盘移动指令",
+//         "type": "geometry_msgs/Twist",
+//         "direction": "publish"
+//       }
+//     ]
+//   },
+//   "actions": {
+//     "manipulation": [
+//       {
+//         "name": "/zj_humanoid/manipulation/instance_segmentation_action",
+//         "description": "实例分割Action",
+//         "type": "manipulation/InstSeg"
+//       }
+//     ],
+//     "navigation": [
+//       {
+//         "name": "/zj_humanoid/navigation/navigation",
+//         "description": "导航指令发布 Action",
+//         "type": "navigation/Navigation"
+//       }
+//     ]
+//   }
+// }
